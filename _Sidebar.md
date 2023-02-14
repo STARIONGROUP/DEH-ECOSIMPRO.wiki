@@ -1,11 +1,9 @@
-## COMET-SDK
-1. [[Home]]
-2. [[Documentation]] Overview
-
-## Build and Release
-1. [[Build and Release|Build-And-Release]]
-
-## ECSS-E-TM-10-25A
-1. [[Overview|ECSS-E-TM-10-25A]]
-2. [Annex A](https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki/ECSS-E-TM-10-25A-Annex-A)
-3. [Annex C](https://github.com/RHEAGROUP/COMET-SDK-Community-Edition/wiki/Annex-C)
+1. [[Purpose|Home]]
+2. [[Structure and Architecture]]
+3. [[How it works]]
+4. [[Related Software]]
+5. [[Considerations]]
+6. [[Testing and Debugging]]
+7. [[Build and Release]]
+8. [[Getting Started]]
+9. [[Contributing and Licensing]]
