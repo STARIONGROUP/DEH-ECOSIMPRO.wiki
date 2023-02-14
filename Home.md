@@ -17,7 +17,7 @@ The DEHP-ECOSIMPRO application is provided to the community under the [GNU Gener
 
 ## Contributing
 
-* [[CLA]]
+* [[CLA|Contributing and Licensing]]
 * [How to contribute](https://github.com/RHEAGROUP/DEH-ECOSIMPRO/blob/master/.github/CONTRIBUTING.md)
 
 ## Other Links
