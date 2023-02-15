@@ -14,6 +14,6 @@ https://github.com/RHEAGROUP/DEH-EASYSML/wiki
 
 https://github.com/RHEAGROUP/DEH-MDSYSML/wiki
 
-https://github.com/RHEAGROUP/DEH-ECOSIMPRO/wiki
+https://github.com/RHEAGROUP/DEH-MATLAB/wiki
 
 https://github.com/RHEAGROUP/DEH-CATIA/wiki
