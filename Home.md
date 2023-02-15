@@ -1,7 +1,21 @@
 ## What is the DEHP-ECOSIMPRO
 
 The DEHP-ECOSIMPRO is a WPF C# application.
-The DEHP-ECOSIMPRO is the RHEA Group data adapter for sharing data between the software [EcosimPro](https://www.ecosimpro.com/) and an [ECSS-E-TM-10-25A](#ecss-e-tm-10-25a) data source.
+The DEHP-ECOSIMPRO is the RHEA Group data adapter for sharing data between the software [EcosimPro](https://www.ecosimpro.com/) and an [ECSS-E-TM-10-25A](#ecss-e-tm-10-25a) data source. 
+
+The EcosimPro adapter is a stand-alone application. It provides a way to exchange data between an ECSS-E-TM-10-25 hub data source and an OPC-UA server built from EcosimPro software. 
+By means of providing connection to an OPC-UA server, the EcosimPro adapter allows the user to run or reset the experiment, which lives in the OPC-UA server and reading data updates on the fly as the variables affected by the experiment server change. 
+
+The adapter is capable of writing values that have been selected from a value set from the hub model to any OPC-UA variable that has write access. 
+
+Since the experiment generates time tagged values for its variable, the adapter keeps track of them, and allows to transfer the whole set or a selection to a hub Parameter of type SampledFunctionParameterType. 
+
+Between the setting up of the mapping and the transfer, the adapter provides a preview of mapped things by Highlighting changes in the relevant data trees and displaying representation of things that have been mapped. It is also possible to filter the preview by selection. 
+
+The adapter keeps track of the mapping and saves in the ExternalIdentifierMap of the open Iteration. 
+
+The EcosimPro Adapter eases the way engineer will use EcosimPro and COMET®, by providing easy data exchange and by allowing the run of experiment. 
+
 
 ### ECSS-E-TM-10-25A
 
